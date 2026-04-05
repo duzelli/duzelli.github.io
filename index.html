@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hey! i'm ege</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <meta name="description" content="Egemen Düzelli - Bachelor Cognitive Neuroscience student at Tilburg University.">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            font-size: 15px;
+            line-height: 1.5;
+            color: #000000;
+            background-color: #ffffff;
+            margin: 0;
+            padding: 0;
+            text-rendering: optimizeLegibility;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .name {
+            font-size: 2.0rem;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+            color: #000000;
+        }
+
+        p {
+            color: #333333;
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+
+        a {
+            color: #000000;
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 2px;
+        }
+
+        a:hover {
+            text-decoration: none;
+        }
+
+        .header-links {
+            margin-bottom: 2rem;
+        }
+
+        .header-links a {
+            margin-right: 15px;
+            color: #333333;
+        }
+
+        .header-links a:last-child {
+            margin-right: 0;
+        }
+
+        .hover-trigger {
+            position: relative;
+            outline: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .hover-content {
+            position: absolute;
+            left: 100%;
+            top: 50%;
+            transform: translateY(-90%);
+            padding-left: 0.4rem;
+            pointer-events: none;
+        }
+
+        .arrow-image {
+            height: 1.5rem;
+            display: block;
+            margin-left: 0.2rem;
+            object-fit: contain;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .hand-image {
+            position: absolute;
+            top: -1.5rem;
+            left: 100%;
+            transform: translate(0.2rem, 0);
+            height: 1.5rem;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .hover-trigger:hover .arrow-image,
+        .hover-trigger:focus .arrow-image {
+            opacity: 1;
+            transition: opacity 0.2s;
+        }
+
+        .hover-trigger:hover .hand-image,
+        .hover-trigger:focus .hand-image {
+            opacity: 1;
+            transition: opacity 0.2s 0.2s;
+        }
+
+        @keyframes breathe {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.6;
+            }
+        }
+
+        .breathe-text {
+            animation: breathe 4s ease-in-out infinite;
+        }
+
+        .hover-trigger:hover .breathe-text,
+        .hover-trigger:focus .breathe-text {
+            animation: none;
+            opacity: 1;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 40px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <p class="name">egemen <span class="hover-trigger" tabindex="0"><span class="breathe-text">düzelli</span><span
+                    class="hover-content"><img src="arrow.png" class="arrow-image" alt="arrow"><img src="hand.png"
+                        class="hand-image" alt="hand"></span></span>
+        </p>
+
+        <div class="header-links">
+            <a href="mailto:hello@duzelli.com">hello@duzelli.com</a>
+            <a href="https://github.com/duzelli" target="_blank" rel="noopener noreferrer">github</a>
+            <a href="https://linkedin.com/in/eduzelli" target="_blank" rel="noopener noreferrer">linkedin</a>
+        </div>
+
+        <p>i study cognitive neuroscience and i am interested in understanding how the brain works, human cognition and
+            neurotechnology.</p>
+
+        <p>i swim, i do calisthenics, and i read books.</p>
+
+        <p>i know a bit about electronics and i am a <a href="https://www.qrz.com/db/TA4RF" target="_blank"
+                rel="noopener noreferrer" style="text-decoration: none;">radio amateur</a>.</p>
+    </div>
+    <!-- 
+      hello! curious about the code?
+      this is a hyperminimalistic website by egemen.
+      glad you're digging around. 
+    -->
+    <script>
+        console.log("%c👋 glad you're digging around in the source. i'm egemen, let's talk about brains.", "color: #333; font-size: 11px;");
+    </script>
+</body>
+
+</html>
